@@ -103,9 +103,13 @@ fit add *.py
 git commit -m "名字隨意"
 git push origin simplifyFectorial
 ```
-這個時候owner的github會出現「***simplifyFactorial*** had recent pushes less than a minute ago    Compare &pull request」 
 
+這個時候owner的github會出現「***simplifyFactorial*** had recent pushes less than a minute ago    <font color=green>Compare &pull request</font>」  按他
 
+<font color=green>Create pull request</font>  再按他
 
+<font color=green>Merge pull request</font>  還有他
+
+<font color=green>Confirm merge</font>  合併完成
 
 [Git工作流程](https://www.ruanyifeng.com/blog/2015/12/git-workflow.html)
