@@ -14,9 +14,7 @@ for迴圈跑得比較短
 要用數學描述物件導向須將物件狀態外部化  (才能用數學描述)
 例 inc(x) -> inc(state) state=x
 
-(´･ω･`)? 回去查傻子
-
-D:\Algorithm\alg\00c-modularize\04-inherit\inherit.py
+(´･ω･`)? 
 
 [__init__和self](https://pixnashpython.pixnet.net/blog/post/28850806-%E3%80%90python%E5%9F%BA%E7%A4%8E%E3%80%91%E4%BB%80%E9%BA%BC%E6%98%AFself%3F%E4%BB%80%E9%BA%BC%E6%98%AF__init__%3F%EF%BC%9A%E7%9C%8B%E5%AE%8C)
 
@@ -37,7 +35,7 @@ D:\Algorithm\alg\00c-modularize\04-inherit\inherit.py
 
 用查表法寫Cn取k C(n,k)
 
-n!用log
+n!數太大時就取log
 
 ```
 import math
@@ -58,8 +56,6 @@ def factorial(n):
     return p
 
 print(factorial(10))
-
-
 ```
 
 
