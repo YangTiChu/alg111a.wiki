@@ -34,7 +34,7 @@ git push origin main
 
 ## 在owner情況下開分支
 
-<font color=Bue>->為執行後結果</font>
+<font color=Blue>->為執行後結果</font>
 ```python
 git branch  -> *main #目前在main分支
 git checkout -b logFactorial #創建logFactorial分支並進入
