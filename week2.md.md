@@ -34,7 +34,8 @@ git push origin main
 
 ## 在owner情況下開分支
 
-<font color=Blue>->為執行後結果</font>
+* ->為執行後結果
+
 ```python
 git branch  -> *main #目前在main分支
 git checkout -b logFactorial #創建logFactorial分支並進入
@@ -104,12 +105,12 @@ git commit -m "名字隨意"
 git push origin simplifyFectorial
 ```
 
-這個時候owner的github會出現「***simplifyFactorial*** had recent pushes less than a minute ago    <font color=Green>Compare &pull request</font>」  按他
+這個時候owner的github會出現「***simplifyFactorial*** had recent pushes less than a minute ago    Compare &pull request」  按他
 
-<font color=Green>Create pull request</font>  再按他
+Create pull request  再按他
 
-<font color=Green>Merge pull request</font>  還有他
+Merge pull request  還有他
 
-<font color=Green>Confirm merge</font>  合併完成
+Confirm merge  合併完成
 
 [Git工作流程](https://www.ruanyifeng.com/blog/2015/12/git-workflow.html)
