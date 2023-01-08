@@ -1,6 +1,6 @@
 # Bin packing problem 裝箱例子
 
-* 使用ChatGPT
+* 使用ChatGPT (產生後貼上)
 * 題目 NP-Complete 數學規劃
 
 問題:舉個裝箱例子並解決他
